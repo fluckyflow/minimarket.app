@@ -17,4 +17,4 @@ Tugas praktikum dengan konsep OOP: interface, class, dan koneksi database MySQL.
 3. Jalankan: java Main
 
 ## Pembuat
-- Nadhif Fahrezi
+- Muchammad Iqbal Hardino
